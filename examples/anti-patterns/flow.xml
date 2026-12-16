@@ -1,0 +1,6 @@
+<mule xmlns="http://www.mulesoft.org/schema/mule/core">
+  <flow name="synthetic">
+    <logger level="INFO" message="#[payload]"/>
+  </flow>
+  <fixture password="SYNTHETIC-NOT-A-SECRET" insecure="true"/>
+</mule>

@@ -1,0 +1,5 @@
+<mule xmlns="http://www.mulesoft.org/schema/mule/core">
+  <flow name="synthetic">
+    <logger level="INFO" message="Order processed"/>
+  </flow>
+</mule>

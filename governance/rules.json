@@ -1,0 +1,11 @@
+{
+  "version": "0.1.0",
+  "rules": [
+    {"id":"MG-SEC-001","control":"DATA-01","severity":"critical","description":"Literal credential-like XML attribute or leaf element"},
+    {"id":"MG-MULE-003","control":"CODE-01","severity":"high","description":"Whole payload or attributes logger expression"},
+    {"id":"MG-MULE-004","control":"CODE-01","severity":"critical","description":"Explicit insecure TLS attribute or element"},
+    {"id":"MG-SUP-001","control":"SUP-01","severity":"high","description":"Dynamic Maven version literal"},
+    {"id":"MG-TEST-001","control":"TEST-01","severity":"high","description":"Explicit Maven test skip set true"},
+    {"id":"MG-XML-001","control":"CODE-01","severity":"critical","description":"DTD or entity declaration rejected before parsing"}
+  ]
+}
