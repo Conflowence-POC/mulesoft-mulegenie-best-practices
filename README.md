@@ -2,7 +2,7 @@
 
 <img src="assets/flowvyna-logo.png" alt="FlowVyna — enterprise integration engineering" width="720">
 
-A community-oriented handbook for secure, reliable, AI-assisted Mule 4 integration engineering. **FlowVyna** (formerly MuleGenie) is Conflowence's AI-powered enterprise integration engineering product. This handbook is a release candidate, not a product certification. It focuses on Mule 4 today; future integration platforms are roadmap items, not verified support.
+A community-oriented handbook for secure, reliable, AI-assisted Mule 4 integration engineering. **FlowVyna** is Conflowence's AI-powered enterprise integration engineering product. This handbook is a release candidate, not a product certification. It focuses on Mule 4 today; future integration platforms are roadmap items, not verified support.
 
 FlowVyna is an independent Conflowence product. MuleSoft, Mule and Anypoint are referenced for technical compatibility and educational guidance; no affiliation, endorsement, or certification by Salesforce or MuleSoft is implied.
 
@@ -35,7 +35,7 @@ The validator is a limited static preflight for XML and POM files, not a Mule co
 
 ## How practices become controls
 
-Document a requirement → add good/bad fixtures → implement a deterministic rule where possible → test → require CI → optionally integrate with a product-side policy enforcement point. Product enforcement is **not** bundled or claimed here. Product-specific audit findings belong in a private report. Existing `MG-*` practice, playbook and rule IDs are deliberately retained for compatibility; they do not indicate that FlowVyna enforces these controls.
+Document a requirement → add good/bad fixtures → implement a deterministic rule where possible → test → require CI → optionally integrate with a product-side policy enforcement point. Product enforcement is **not** bundled or claimed here. Product-specific audit findings belong in a private report. Practice, playbook and rule IDs are stable evidence references; they do not indicate that FlowVyna enforces these controls.
 
 ## Compatibility and sources
 

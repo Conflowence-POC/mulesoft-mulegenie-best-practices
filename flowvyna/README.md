@@ -1,6 +1,6 @@
 # FlowVyna AI-assisted development recipes
 
-FlowVyna is the new name for MuleGenie. These recipes target Mule 4; they are not a claim of support for other runtimes.
+These FlowVyna recipes target Mule 4; they are not a claim of support for other runtimes.
 These are portable prompts, not proof of automatic skill ingestion or product enforcement. Use approved models and synthetic data; review outputs. Supply only approved contracts, versions, fixtures and project constraints.
 
 ## P01 — Contract-first design
