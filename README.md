@@ -1,6 +1,10 @@
-# MuleSoft + MuleGenie Integration Engineering Handbook
+# MuleSoft + FlowVyna Integration Engineering Handbook
 
-A community-oriented, vendor-focused handbook for secure, reliable, AI-assisted Mule 4 integration engineering. Maintained by Conflowence (proposed). This is an initial release candidate, not a certification of the MuleGenie product.
+<img src="assets/flowvyna-logo.png" alt="FlowVyna — enterprise integration engineering" width="720">
+
+A community-oriented handbook for secure, reliable, AI-assisted Mule 4 integration engineering. **FlowVyna** (formerly MuleGenie) is Conflowence's AI-powered enterprise integration engineering product. This handbook is a release candidate, not a product certification. It focuses on Mule 4 today; future integration platforms are roadmap items, not verified support.
+
+FlowVyna is an independent Conflowence product. MuleSoft, Mule and Anypoint are referenced for technical compatibility and educational guidance; no affiliation, endorsement, or certification by Salesforce or MuleSoft is implied.
 
 ## Start here
 
@@ -8,7 +12,7 @@ A community-oriented, vendor-focused handbook for secure, reliable, AI-assisted 
 |---|---|
 | Design or review an integration | [Engineering standards](best-practices/README.md) |
 | Choose an integration pattern | [Pattern catalog](integration-patterns/README.md) |
-| Use AI responsibly | [Prompt recipes](mulegenie/README.md) |
+| Use AI responsibly | [Prompt recipes](flowvyna/README.md) |
 | Apply role-specific guidance | [Playbooks](playbooks/README.md) |
 | Understand security gates | [Control catalog](security/README.md) |
 | Run the starter policy checks | [Governance](governance/README.md) |
@@ -31,7 +35,7 @@ The validator is a limited static preflight for XML and POM files, not a Mule co
 
 ## How practices become controls
 
-Document a requirement → add good/bad fixtures → implement a deterministic rule where possible → test → require CI → optionally integrate with a product-side policy enforcement point. Product enforcement is **not** bundled or claimed here. Product-specific audit findings belong in a private report.
+Document a requirement → add good/bad fixtures → implement a deterministic rule where possible → test → require CI → optionally integrate with a product-side policy enforcement point. Product enforcement is **not** bundled or claimed here. Product-specific audit findings belong in a private report. Existing `MG-*` practice, playbook and rule IDs are deliberately retained for compatibility; they do not indicate that FlowVyna enforces these controls.
 
 ## Compatibility and sources
 
@@ -42,6 +46,6 @@ The handbook targets Mule 4. Verify exact runtime, Java, connector, Maven and MU
 * [MUnit documentation](https://docs.mulesoft.com/munit/latest/)
 * [API governance](https://docs.mulesoft.com/api-governance/)
 * [Mule Maven plugin](https://docs.mulesoft.com/mule-runtime/latest/mmp-concept)
-* [MuleGenie](https://mulegenie.ai)
+* [FlowVyna branding and AI-assisted development recipes](flowvyna/README.md)
 
 See [CONTRIBUTING](CONTRIBUTING.md), [SECURITY](SECURITY.md), [roadmap](ROADMAP.md) and [changelog](CHANGELOG.md).
